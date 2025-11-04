@@ -1,0 +1,14 @@
+C:\Users\tayna.jssilva\source\repos\Logica de programação primeira  aula\bin\Debug\net8.0\Logica de programação primeira  aula.exe
+C:\Users\tayna.jssilva\source\repos\Logica de programação primeira  aula\bin\Debug\net8.0\Logica de programação primeira  aula.deps.json
+C:\Users\tayna.jssilva\source\repos\Logica de programação primeira  aula\bin\Debug\net8.0\Logica de programação primeira  aula.runtimeconfig.json
+C:\Users\tayna.jssilva\source\repos\Logica de programação primeira  aula\bin\Debug\net8.0\Logica de programação primeira  aula.dll
+C:\Users\tayna.jssilva\source\repos\Logica de programação primeira  aula\bin\Debug\net8.0\Logica de programação primeira  aula.pdb
+C:\Users\tayna.jssilva\source\repos\Logica de programação primeira  aula\obj\Debug\net8.0\Logica de programação primeira  aula.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tayna.jssilva\source\repos\Logica de programação primeira  aula\obj\Debug\net8.0\Logica de programação primeira  aula.AssemblyInfoInputs.cache
+C:\Users\tayna.jssilva\source\repos\Logica de programação primeira  aula\obj\Debug\net8.0\Logica de programação primeira  aula.AssemblyInfo.cs
+C:\Users\tayna.jssilva\source\repos\Logica de programação primeira  aula\obj\Debug\net8.0\Logica de programação primeira  aula.csproj.CoreCompileInputs.cache
+C:\Users\tayna.jssilva\source\repos\Logica de programação primeira  aula\obj\Debug\net8.0\Logica de programação primeira  aula.dll
+C:\Users\tayna.jssilva\source\repos\Logica de programação primeira  aula\obj\Debug\net8.0\refint\Logica de programação primeira  aula.dll
+C:\Users\tayna.jssilva\source\repos\Logica de programação primeira  aula\obj\Debug\net8.0\Logica de programação primeira  aula.pdb
+C:\Users\tayna.jssilva\source\repos\Logica de programação primeira  aula\obj\Debug\net8.0\Logica de programação primeira  aula.genruntimeconfig.cache
+C:\Users\tayna.jssilva\source\repos\Logica de programação primeira  aula\obj\Debug\net8.0\ref\Logica de programação primeira  aula.dll
